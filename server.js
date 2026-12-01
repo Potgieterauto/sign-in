@@ -11,7 +11,7 @@ app.use(cookieParser());
 // Firestore connection, using the key stored in Render
 const serviceAccount = JSON.parse(process.env.FIREBASE_SERVICE_ACCOUNT);
 initializeApp({ credential: cert(serviceAccount) });
-const db = getFirestore();
+const db = getFirestore("jarvis");
 
 const client = new OAuth2Client(
   process.env.GOOGLE_CLIENT_ID,
